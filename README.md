@@ -6,8 +6,7 @@
 <h1 align="center">Hi, I'm <span style="color:#0077ff">NXPTUNX</span> 🏁</h1>
 
 <p align="center">
-  <em>“It’s not always about speed. It’s about control.” – MF GHOST</em>
-  <em>“On the edge of control, the mind leaves the body… and what drives isn't the driver anymore.” – nxptunx</em>
+  <em>“On the edge of control, the mind leaves the body… and what drives isn't the driver anymore.”</em>
 </p>
 
 ---
