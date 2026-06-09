@@ -11,12 +11,12 @@
 
 ---
 
-### 🛠️ About Me
+### About Me
 Developer,Racer,Producer,Nerd
 
 ---
 
-### 📬 Contact Me
+### Contact Me
 
 [![Gmail](https://img.shields.io/badge/-anvarbilmemek@gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:anvarbilmemek@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-%40nxptunx-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/nxptunx)
@@ -25,7 +25,7 @@ Developer,Racer,Producer,Nerd
 
 ---
 
-### 🧰 Tech Stack
+### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -38,16 +38,12 @@ Developer,Racer,Producer,Nerd
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nxptunx&show_icons=true&theme=tokyonight" height="180">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nxptunx&layout=compact&theme=tokyonight" height="180">
 </p>
-
----
-
-### 🏎️ Fun Badges
 
 ![Visitors](https://komarev.com/ghpvc/?username=nxptunx&style=flat-square&color=blue)
 
