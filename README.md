@@ -12,7 +12,7 @@
 ---
 
 ### About Me
-Developer,Racer,Producer,Nerd
+Developer,Racer,Producer
 
 ---
 
