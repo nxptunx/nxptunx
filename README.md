@@ -3,10 +3,10 @@
   <img src="neptune-wave-dyln.gif" alt="NXPTUNX" width="600">
 </p>
 
-<h1 align="center">Hi, I'm <span style="color:#0077ff">NXPTUNX</span> 🏁</h1>
+<h1 align="center">Hi, I'm <span style="color:#0077ff">NXPTUNX</span></h1>
 
 <p align="center">
-  <em>“On the edge of control, the mind leaves the body… and what drives isn't the driver anymore.”</em>
+  <em>“if this one doesnt work too,the next thing i will be committing is a suicide.”</em>
 </p>
 
 ---
